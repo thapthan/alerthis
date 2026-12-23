@@ -1,0 +1,16 @@
+.track-orders > div { display: grid; gap: 16px; }
+.track-orders .track-order-card { display: block; padding: 20px; border: 1px solid var(--line); border-radius: 16px; background: #fff; }
+.track-order-card + .track-order-card { border-top: 1px solid var(--line); }
+.track-order-card header { display: flex; align-items: flex-start; justify-content: space-between; gap: 18px; }
+.track-order-card h3 { margin: 2px 0 6px; font-size: 1.05rem; }
+.track-order-card p { margin: 3px 0; }
+.track-order-card__label { color: var(--muted); font-size: .72rem !important; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+.track-order-card__status { display: grid; justify-items: end; gap: 6px; text-align: right; }
+.track-order-card__status strong { color: var(--ink); font-size: 1.05rem; }
+.track-order-card__items { margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--line); }
+.track-order-card__items h4 { margin: 0 0 9px; color: var(--ink); font-size: .88rem; }
+.track-order-card__items ul { display: grid; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.track-order-card__items li { display: flex; justify-content: space-between; gap: 16px; color: var(--muted); font-size: .88rem; }
+.track-order-card__items li b, .track-order-card__items li strong { color: var(--ink); }
+.track-order-card__items li strong { white-space: nowrap; }
+@media (max-width: 620px) { .track-order-card header { display: grid; gap: 14px; } .track-order-card__status { justify-items: start; text-align: left; } }
